@@ -64,3 +64,22 @@ export async function checkLogIn() {
         }
     }
 }
+
+export async function searchBuses() {
+
+    let destination = document.getElementById("textDestination").value
+    let startLocation = document.getElementById("textStartLocation").value
+
+    const response = await fetch(
+        `https://api.freeprojectapi.com/api/BusBooking/searchBus?fromLocation=${startLocation}&toLocation=${destination}`,
+        {
+            method: "GET",
+            headers: {
+                "Accept": "application/json"
+            }
+        }
+    );
+    const data = await response.json();
+
+    console.log(data);
+}

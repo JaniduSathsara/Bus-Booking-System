@@ -40,19 +40,16 @@
                 <div class="row g-3">
                     <div class="col-md-4">
                         <label class="form-label">From</label>
-                        <input type="text" class="form-control" placeholder="Enter starting location">
+                        <input type="text" id="textStartLocation" class="form-control" placeholder="Enter start Location">
+
                     </div>
                     <div class="col-md-4">
                         <label class="form-label">To</label>
-                        <input type="text" class="form-control" placeholder="Enter destination">
-                    </div>
-                    <div class="col-md-4">
-                        <label class="form-label">Travel Date</label>
-                        <input type="date" class="form-control">
+                        <input type="text" id="textDestination" class="form-control" placeholder="Enter destination">
                     </div>
                     <div class="col-12 text-center mt-4">
-                        <button class="btn btn-warning btn-lg px-5">
-                            Search Buses
+                        <button onclick="btnSearch()" class="btn btn-warning btn-lg px-5">
+                        Search Buses
                         </button>
                     </div>
                 </div>
