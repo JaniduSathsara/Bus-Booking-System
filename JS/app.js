@@ -37,15 +37,15 @@ export async function addNewUser() {
 
 export async function checkLogIn() {
 
-    let userName = document.getElementById("txtEmail").value;
-    let password = document.getElementById("txtPassword").value;
+    let userNames = document.getElementById("txtEmail").value;
+    let passwords = document.getElementById("txtPassword").value;
 
-    if (userName === "" || password === "") {
+    if (userNames === "" || passwords === "") {
         alert("Enter values");
     } else {
         let loginObj = {
-            userName: userName,
-            password: password
+            userName: userNames,
+            password: passwords
         };
         const response = await fetch(
             "https://api.freeprojectapi.com/api/BusBooking/login",
