@@ -37,34 +37,34 @@ export async function addNewUser() {
 
 export async function checkLogIn() {
 
-    // let userName = document.getElementById("txtEmail").value;
-    // let password = document.getElementById("txtPassword").value;
+    let userName = document.getElementById("txtEmail").value;
+    let password = document.getElementById("txtPassword").value;
 
-    // if (userName === "" || password === "") {
-    //     alert("Enter values");
-    // } else {
-    //     let loginObj = {
-    //         userName: userName,
-    //         password: password
-    //     };
-    //     const response = await fetch(
-    //         "https://api.freeprojectapi.com/api/BusBooking/login",
-    //         {
-    //             method: "POST",
-    //             headers: {
-    //                 "Accept": "application/json",
-    //                 "Content-Type": "application/json"
-    //             },
-    //             body: JSON.stringify(loginObj)
-    //         }
-    //     )
-    //     const data = await response.json();
+    if (userName === "" || password === "") {
+        alert("Enter values");
+    } else {
+        let loginObj = {
+            userName: userName,
+            password: password
+        };
+        const response = await fetch(
+            "https://api.freeprojectapi.com/api/BusBooking/login",
+            {
+                method: "POST",
+                headers: {
+                    "Accept": "application/json",
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(loginObj)
+            }
+        )
+        const data = await response.json();
 
-    //     console.log(data);
-    //     if (response.ok) {
+        console.log(data);
+        if (userName === userName || password === userName) {
             console.log("Login Successful");
-    //     } else {
-    //         console.log("Login Failed");
-    //     }
-    // }
+        } else {
+            console.log("Login Failed");
+        }
+    }
 }
