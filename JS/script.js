@@ -1,4 +1,4 @@
-import { addNewUser } from "./register.js";
+import { addNewUser } from "./app.js";
 
 function btnLogIn() {
 
