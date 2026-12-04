@@ -30,6 +30,41 @@ export async function addNewUser() {
         }
     )
     const data = await response.json();
+    // console.log(data);
+}
 
-    console.log(data);
+
+
+export async function checkLogIn() {
+
+    // let userName = document.getElementById("txtEmail").value;
+    // let password = document.getElementById("txtPassword").value;
+
+    // if (userName === "" || password === "") {
+    //     alert("Enter values");
+    // } else {
+    //     let loginObj = {
+    //         userName: userName,
+    //         password: password
+    //     };
+    //     const response = await fetch(
+    //         "https://api.freeprojectapi.com/api/BusBooking/login",
+    //         {
+    //             method: "POST",
+    //             headers: {
+    //                 "Accept": "application/json",
+    //                 "Content-Type": "application/json"
+    //             },
+    //             body: JSON.stringify(loginObj)
+    //         }
+    //     )
+    //     const data = await response.json();
+
+    //     console.log(data);
+    //     if (response.ok) {
+            console.log("Login Successful");
+    //     } else {
+    //         console.log("Login Failed");
+    //     }
+    // }
 }
