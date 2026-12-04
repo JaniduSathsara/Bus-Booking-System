@@ -1,6 +1,5 @@
 
 export async function addNewUser() {
-
     let name = document.getElementById("txtName").value;
     let email = document.getElementById("txtEmail").value;
     let password = document.getElementById("txtPassword").value;
@@ -17,7 +16,6 @@ export async function addNewUser() {
         refreshToken: "",
         refreshTokenExpiryTime: new Date().toISOString()
     };
-
     const response = await fetch(
         "https://api.freeprojectapi.com/api/BusBooking/AddNewUser",
         {
@@ -30,13 +28,11 @@ export async function addNewUser() {
         }
     )
     const data = await response.json();
-    // console.log(data);
+    console.log(data);
 }
 
 
-
 export async function checkLogIn() {
-
     let userNames = document.getElementById("txtEmail").value;
     let passwords = document.getElementById("txtPassword").value;
 
@@ -59,10 +55,10 @@ export async function checkLogIn() {
             }
         )
         const data = await response.json();
-
-        console.log(data);
-        if (userName === userName || password === userName) {
-            console.log("Login Successful");
+        // console.log(data);
+        if (response.ok) {
+            // console.log("Login Successful");
+            window.location.assign("index.html");
         } else {
             console.log("Login Failed");
         }
