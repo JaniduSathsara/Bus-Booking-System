@@ -115,8 +115,8 @@ export function addBooking() {
     let busName = document.getElementById("busName").textContent.replace("Bus No: ", "").trim();
     let from = document.getElementById("startLocation").textContent.trim();
     let to = document.getElementById("destination").textContent.trim();
-    let price = 250;
-    let status = "paid";
+    let price = Math.floor(Math.random() * 499) + 1;
+    let status = Math.random() < 0.5 ? "paid" : "non-paid";
     let bookingId = "B" + Date.now();
     // console.log(busName);
     // console.log(from);
@@ -147,7 +147,9 @@ export function displayBookings() {
                 <td>${b.from}</td>
                 <td>Rs. ${b.price}</td>
                 <td>
-                    <span class="badge bg-success">${b.status}</span>
+                    <span class="badge ${b.status === 'paid' ? 'bg-success' : 'bg-warning'}">
+                        ${b.status}
+                    </span>
                 </td>
             </tr>
         `
