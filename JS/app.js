@@ -28,7 +28,8 @@ export async function addNewUser() {
         }
     )
     const data = await response.json();
-    console.log(data);
+    // console.log(data);
+    alert("Account created Succesfully! click login to enter")
 }
 
 
@@ -74,20 +75,19 @@ export async function searchBuses() {
     const filteredBuses = data.filter(bus =>
         bus.fromLocation.toLowerCase() === startLocation.toLowerCase() &&
         bus.toLocation.toLowerCase() === destination.toLowerCase()
-    );
-
-    let html = "";
+    )
+    let html = ""
     for (let i = 0; i < filteredBuses.length; i++) {
         let bus = filteredBuses[i];
         html += `
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow-sm">
                     <div class="card-header bg-primary text-white">
-                        <h5>Bus No: ${bus.busName}</h5>
+                        <h5 id="busName">Bus No: ${bus.busName}</h5>
                     </div>
 
                     <div class="card-body">
-                        <h5>${bus.fromLocation} → ${bus.toLocation}</h5>
+                        <h5 id="startLocation">${bus.fromLocation} → <span id="destination">${bus.toLocation}</span></h5>
 
                         <p>Route: ${bus.routeNo}</p>
                         <p>Departure: ${bus.depTime}</p>
@@ -107,7 +107,33 @@ export async function searchBuses() {
         document.getElementById("availableBusses").innerHTML = `
             <h1 class="text-center">Sorry no buses available!</h1>
             <br>
-         `
+        `;
     }
-
 }
+
+export function displayBookings() {
+
+    let busName = document.getElementById("busName").value
+    let from = document.getElementById("startLocation").value
+    let to = document.getElementById("destination").value
+    let price = 250;
+    let status = "paid"
+    let bookingId = "B001"
+
+    document.getElementById("bookingTableBody").innerHTML += `
+        <tr>
+            <td>${bookingId}</td>
+            <td>${busName}</td>
+            <td>${from}</td>
+            <td>${to}</td>
+            <td>Rs. ${price}</td>
+            <td>
+                <span class="badge bg-success">${status}</span>
+            </td>
+            <td>
+            </td>
+        </tr>
+    `
+    console.log(document.getElementById("bookingTableBody"));
+}
+
