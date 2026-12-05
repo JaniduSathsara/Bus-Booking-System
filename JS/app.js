@@ -94,12 +94,20 @@ export async function searchBuses() {
                         <p>Arrival: ${bus.arrTime}</p>
                         <p>Type: ${bus.type}</p>
                     </div>
+                    <button onclick="btnBook()" class="btn btn-warning btn-lg px-5">
+                        Book
+                    </button>
                 </div>
             </div>
         `
     }
-    document.getElementById("availableBusses").innerHTML =`
-        <h1 class = "text-center">Sorry no buses available! </h1>
-        <br>
-    `
+    if (filteredBuses.length > 0) {
+        document.getElementById("availableBusses").innerHTML = html;
+    } else {
+        document.getElementById("availableBusses").innerHTML = `
+            <h1 class="text-center">Sorry no buses available!</h1>
+            <br>
+         `
+    }
+
 }
