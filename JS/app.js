@@ -100,5 +100,6 @@ export async function searchBuses() {
     }
     document.getElementById("availableBusses").innerHTML =`
         <h1 class = "text-center">Sorry no buses available! </h1>
+        <br>
     `
 }
