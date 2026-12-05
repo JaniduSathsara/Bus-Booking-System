@@ -1,4 +1,4 @@
-import { addNewUser, checkLogIn, searchBuses ,displayBookings} from "./app.js";
+import { addNewUser, checkLogIn, searchBuses, addBooking, displayBookings } from "./app.js";
 
 window.btnLogIn = function () {
     checkLogIn()
@@ -16,5 +16,8 @@ window.btnViewMyBookings = function () {
 }
 
 window.btnBook = function () {
-    displayBookings()
+    addBooking()
+}
+if (document.getElementById("bookingTableBody")) {
+    displayBookings();
 }

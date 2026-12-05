@@ -111,29 +111,47 @@ export async function searchBuses() {
     }
 }
 
-export function displayBookings() {
-
-    let busName = document.getElementById("busName").value
-    let from = document.getElementById("startLocation").value
-    let to = document.getElementById("destination").value
+export function addBooking() {
+    let busName = document.getElementById("busName").textContent.replace("Bus No: ", "").trim();
+    let from = document.getElementById("startLocation").textContent.trim();
+    let to = document.getElementById("destination").textContent.trim();
     let price = 250;
-    let status = "paid"
-    let bookingId = "B001"
-
-    document.getElementById("bookingTableBody").innerHTML += `
-        <tr>
-            <td>${bookingId}</td>
-            <td>${busName}</td>
-            <td>${from}</td>
-            <td>${to}</td>
-            <td>Rs. ${price}</td>
-            <td>
-                <span class="badge bg-success">${status}</span>
-            </td>
-            <td>
-            </td>
-        </tr>
-    `
-    console.log(document.getElementById("bookingTableBody"));
+    let status = "paid";
+    let bookingId = "B" + Date.now();
+    // console.log(busName);
+    // console.log(from);
+    // console.log(to);
+    let booking = {
+        bookingId: bookingId,
+        busName: busName,
+        from: from,
+        price: price,
+        status: status
+    };
+    let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+    bookings.push(booking);
+    localStorage.setItem("bookings", JSON.stringify(bookings));
+    alert("Booking Successful!");
 }
 
+
+export function displayBookings() {
+    let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+    let tableBody = document.getElementById("bookingTableBody");
+    tableBody.innerHTML = "";
+    bookings.forEach(function (b) {
+        tableBody.innerHTML += `
+            <tr>
+                <td>${b.bookingId}</td>
+                <td>${b.busName}</td>
+                <td>${b.from}</td>
+                <td>Rs. ${b.price}</td>
+                <td>
+                    <span class="badge bg-success">${b.status}</span>
+                </td>
+            </tr>
+        `
+    })
+}
+
+// localStorage.clear()
