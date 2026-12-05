@@ -12,6 +12,7 @@ window.btnSearch = function () {
     searchBuses()
 }
 
-window.btnBookNow = function () {
-// sweet alert
+window.btnViewMyBookings = function () {
+    // sweet alert
+    window.location.assign("booking.html");
 }
