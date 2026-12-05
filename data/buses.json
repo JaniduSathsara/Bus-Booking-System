@@ -1,0 +1,92 @@
+[
+    {
+        "busName": "SLTB",
+        "routeNo": "2-1",
+        "fromLocation": "Colombo",
+        "toLocation": "Galle",
+        "depTime": "04:00 AM",
+        "arrTime": "07:40 AM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "2-1",
+        "fromLocation": "Colombo",
+        "toLocation": "Matara",
+        "depTime": "05:00 AM",
+        "arrTime": "09:00 AM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "2-1",
+        "fromLocation": "Colombo",
+        "toLocation": "Hambantota",
+        "depTime": "06:00 AM",
+        "arrTime": "11:30 AM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "01",
+        "fromLocation": "Colombo",
+        "toLocation": "Kandy",
+        "depTime": "05:30 AM",
+        "arrTime": "09:00 AM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "04",
+        "fromLocation": "Colombo",
+        "toLocation": "Kurunegala",
+        "depTime": "06:15 AM",
+        "arrTime": "09:00 AM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "15",
+        "fromLocation": "Colombo",
+        "toLocation": "Anuradhapura",
+        "depTime": "04:30 AM",
+        "arrTime": "10:00 AM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "87",
+        "fromLocation": "Colombo",
+        "toLocation": "Jaffna",
+        "depTime": "06:00 AM",
+        "arrTime": "01:30 PM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "99",
+        "fromLocation": "Colombo",
+        "toLocation": "Badulla",
+        "depTime": "05:00 AM",
+        "arrTime": "02:00 PM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "08",
+        "fromLocation": "Colombo",
+        "toLocation": "Ratnapura",
+        "depTime": "06:30 AM",
+        "arrTime": "09:30 AM",
+        "type": "CTB"
+    },
+    {
+        "busName": "SLTB",
+        "routeNo": "240",
+        "fromLocation": "Colombo",
+        "toLocation": "Negombo",
+        "depTime": "05:45 AM",
+        "arrTime": "07:00 AM",
+        "type": "CTB"
+    }
+]
