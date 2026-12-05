@@ -1,110 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Bus Booking System</title>
+    <title>Login - Bus Booking System</title>
 
     <link rel="stylesheet" href="CSS/style.css">
-
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 
 </head>
 
 <body class="bg-light">
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#">Bus Booking</a>
-            <div class="navbar-nav ms-auto">
-                <a class="nav-link active" href="#">Home</a>
-                <a class="nav-link" href="booking.html">My Bookings</a>
-                <a class="nav-link" href="login.html">Logout</a>
-            </div>
-        </div>
-    </nav>
-
-    <div class="bg-primary text-white text-center py-5">
-        <div class="container">
-            <h1 class="fw-bold">Travel Anywhere With Us</h1>
-            <p class="lead">Find and book your bus tickets easily.</p>
-        </div>
-    </div>
-    <div class="container my-5">
-        <div class="card shadow">
+    <div class="container d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+        <div class="card shadow border-0" style="width: 100%; max-width: 450px;">
             <div class="card-body p-4">
-                <h3 class="text-center mb-4">Search Your Bus</h3>
-                <div class="row g-3">
-                    <div class="col-md-4">
-                        <label class="form-label">From</label>
-                        <input type="text" id="textStartLocation" class="form-control"
-                            placeholder="Enter start Location">
-
+                <h2 class="text-center fw-bold mb-2">
+                    Welcome Back!
+                </h2>
+                <p class="text-center text-muted mb-4">
+                    Login to your account
+                </p>
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input id="txtEmail" type="email" class="form-control" placeholder="Enter your email" required>
                     </div>
-                    <div class="col-md-4">
-                        <label class="form-label">To</label>
-                        <input type="text" id="textDestination" class="form-control" placeholder="Enter destination">
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input id="txtPassword" type="password" class="form-control" placeholder="Enter your password" required>
                     </div>
-                    <div class="col-12 text-center mt-4">
-                        <button onclick="btnSearch()" class="btn btn-warning btn-lg px-5">
-                            Search Buses
-                        </button>
-                        <button onclick="btnViewMyBookings()" class="btn btn-warning btn-lg px-5">
-                            My bookings
-                        </button>
+                    <div class="d-flex justify-content-between mb-4">
+                        <a href="#" class="text-decoration-none">
+                            Forgot Password?
+                        </a>
                     </div>
-                </div>
-            </div>
-        </div>
-        <br>
-        <div id="availableBusses"></div>
-    </div>
-    <div class="container my-5">
-        <h2 class="text-center mb-4">Why Choose Us?</h2>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body text-center">
-                        <h4>Easy Booking</h4>
-                        <p class="text-muted">
-                            Book your bus tickets easily and quickly.
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body text-center">
-                        <h4>Choose Your Seat</h4>
-                        <p class="text-muted">
-                            Select your preferred seat before booking.
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body text-center">
-                        <h4>Safe Journey</h4>
-                        <p class="text-muted">
-                            Enjoy a comfortable and safe journey.
-                        </p>
-                    </div>
+                    <button type="button" class="btn btn-primary w-100" onclick="btnLogIn()">
+                        Login
+                    </button>
+                </form>
+                <div class="text-center mt-4">
+                    <p>
+                        Don't have an account?
+                        <a href="register.html" class="text-decoration-none fw-bold">
+                            Register
+                        </a>
+                    </p>
                 </div>
             </div>
         </div>
     </div>
-    </div>
-    <footer class="bg-dark text-white text-center py-3">
-        <p class="mb-0">
-            © 2026 Bus Booking System. All Rights Reserved.
-        </p>
-    </footer>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
-        crossorigin="anonymous"></script>
     <script type="module" src="JS/script.js"></script>
 </body>
 

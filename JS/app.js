@@ -60,7 +60,7 @@ export async function checkLogIn() {
         if (response.ok) {
             // console.log("Login Successful");
             alert("Booking successful! Booking ID: " + data.bookingId);
-            window.location.assign("index.html");
+            window.location.assign("homePage.html");
         } else {
             console.log("Login Failed");
         }
